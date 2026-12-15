@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 4704342953497128769
+  m_GuidHigh: 7952349386394381742
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5349548250509404346
+      m_GuidHigh: 6810981942995130519
+    m_SerializedTextureGuid:
+      m_GuidLow: 4189609690663714728
+      m_GuidHigh: 13835783030295591947
+    m_Size: {x: 0.297, y: 0.21}
+    m_SpecifySize: 1
+    m_Name: PosterPortal
+    m_Texture: {fileID: 2800000, guid: ef8b7fa87bd03a240b7c25665c9302c0, type: 3}
+  - m_SerializedGuid:
+      m_GuidLow: 4786331218461484416
+      m_GuidHigh: 14864431036089475248
+    m_SerializedTextureGuid:
+      m_GuidLow: 550601945647023799
+      m_GuidHigh: 4054188242207463160
+    m_Size: {x: 0.297, y: 0.21}
+    m_SpecifySize: 1
+    m_Name: PosterEstacion
+    m_Texture: {fileID: 2800000, guid: 66ee06b7218d07a4f85657edb95e4338, type: 3}
